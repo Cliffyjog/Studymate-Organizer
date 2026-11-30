@@ -1,0 +1,8 @@
+1|Python Lab File 1–5|Practical|2026CSAE100|25-11-2026|High|Pending|15-11-2026
+2|Calculus Quiz 2 Prep|Quiz|MATH101|29-11-2026|High|Pending|22-11-2026
+3|StudyMate Milestone 2|Project|2026CSAE100|30-11-2026|High|Pending|10-11-2026
+4|Digital Logic Assignment|Assignment|ECE102|02-12-2026|Medium|Pending|24-11-2026
+5|Physics Wave Optics Notes|Assignment|PHY101|10-12-2026|Low|Pending|25-11-2026
+6|Python Milestone 1 Proposal|Project|2026CSAE100|30-09-2026|High|Completed|18-09-2026
+7|Linear Algebra Worksheet 1|Assignment|MATH101|15-10-2026|Medium|Completed|05-10-2026
+8|C Programming Basics Lab|Practical|2026CSAE100|05-11-2026|Medium|Completed|28-10-2026

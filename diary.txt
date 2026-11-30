@@ -1,0 +1,5 @@
+1|29-11-2026|First Day at College|First day at college, Met new people.\nFood was great. I hope the food quality remains the same
+2|26-11-2026|Python File Handling Lab|Practiced reading and writing text files using with open().\nLearned how to split records cleanly using pipe delimiters.
+3|27-11-2026|Calculus Quiz Preparation|Solved practice problems on limits and derivatives for MATH101.\nNeed to review integration rules tomorrow.
+4|28-11-2026|StudyMate Team Sync|Divided StudyMate modules among all five team members.\nTested date validation and deadline reminder logic.
+5|29-11-2026|Milestone 2 Final Review|Completed Activity 3 to Activity 7 documentation and verified all test cases before submission.
